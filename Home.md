@@ -1,1 +1,1 @@
-Dropper shop插件使用文档
+Dropper shop插件使用文档，本插件必须使用java11或以上版本运行。
